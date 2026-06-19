@@ -1,9 +1,10 @@
-function Home() {
+import Layout from "../components/layout/Layout";
+import ProjectForm from "../components/form/ProjectForm";
+
+export default function Home() {
   return (
-    <div>
-      <h1>WBS AI Generator</h1>
-    </div>
+    <Layout>
+      <ProjectForm />
+    </Layout>
   );
 }
-
-export default Home;
